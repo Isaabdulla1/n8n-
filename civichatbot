@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Widget Test</title>
+</head>
+<body>
+  <script>
+    window.ChatWidgetConfig = {
+      webhook: {
+        url: 'http://localhost:5678/webhook/4d558230-bb11-4138-91bf-918db2fea056/chat',
+        route: 'general'
+      },
+      branding: {
+        logo: 'https://i.postimg.cc/G3MP8ptY/images-(1).png',
+        name: 'Civi Chatbot',
+        welcomeText: 'Hi 👋, wie kann ich helfen?',
+        responseTimeText: 'civicrm '
+      },
+      style: {
+        primaryColor: '#0F265C',
+        secondaryColor: '#E6007D',
+        position: 'right',
+        backgroundColor: '#ffffff',
+        fontColor: '#333333'
+      }
+    };
+
+    const script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/gh/WayneSimpson/n8n-chatbot-template@ba944c3/chat-widget.js';
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>
